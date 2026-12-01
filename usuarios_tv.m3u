@@ -188,6 +188,15 @@ https://bigboss.bemtv.cn/STREAM/1007/playlist.m3u8
 #EXTINF:-1 tvg-id="629dtv.cl" group-title="Deportes",TyC
 https://g10.bemtv.cn/STREAM/6810/playlist.m3u8
 
+#EXTINF:-1 tvg-id="1" group-title="Deportes",DSports
+https://g10.bemtv.cn/STREAM/22647/playlist.m3u8
+
+#EXTINF:-1 tvg-id="1" group-title="Deportes",DSports 2
+http://201.240.104.137:8000/play/dtv2/index.m3u8
+
+#EXTINF:-1 tvg-id="1" group-title="Deportes",DSports +
+https://g10.bemtv.cn/STREAM/21240/playlist.m3u8
+
 #EXTINF:-1 tvg-id="732dtv.cl" group-title="Cultura",Discovery Channel
 http://45.235.37.226/discoveryhd/index.m3u8
 
