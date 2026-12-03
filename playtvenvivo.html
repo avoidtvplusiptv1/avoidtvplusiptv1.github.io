@@ -1,25 +1,124 @@
-<html>
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Play TV en vivo!</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Figtree:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0f1322; --panel:#171c30; --panel2:#1e2440; --line:#2b3254;
+  --text:#eef1fb; --muted:#a9b1d1; --accent:#7c8cff; --code:#ffcf5c;
+  --display:"Bricolage Grotesque","Trebuchet MS",system-ui,sans-serif;
+  --body:"Figtree",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{background:var(--bg);color:var(--text);font:400 1.0625rem/1.6 var(--body);-webkit-font-smoothing:antialiased}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--code);outline-offset:3px;border-radius:6px}
 
-<head><title>Play TV en vivo!</title></head>
-      <link href="vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet" type="text/css"/>
-      <link href="vendor/animate/animate.css" rel="stylesheet" type="text/css"/>
-      <link href="style.css" rel="stylesheet" type="text/css"/>
-   </head>
-<body bgcolor="#000000">
-	
-<ul>
-  <li><a href="index.html"><img alt src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjh7ce0raUOLbFVLhquZfJfR3kZuebugpfejlOpXEz-ySlYDtXJdqF5b8wvUABXLveDZWfqwLeal2ki8v6w6qMqMYdRraru3lwzaewvE1I6zqi_a2kT1NgBy7bER6nzJrgZwLgbLe0_nBMkc63Sh8B-UUfKWCYArMFXmSiwkQ_2JvJWem01EspKOl-B3xIg/s400/home.jpg" width="50" /></a></li>
-  <li><a href="index.html">Inicio</a></li>
-  <li><a href="playtvenvivo.html">PlayTV</a></li>
-  <li><a href="listasm3u.html">Listas M3U</a></li>
-  <li><a href="tienda.html">Tienda</a></li>
-  <li><a href="dispositivoscompatibles.html">Dispositivos Compatibles</a></li>
-</ul>
+/* Navegación */
+.nav{position:sticky;top:0;z-index:10;background:rgba(15,19,34,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav ul{list-style:none;display:flex;align-items:center;gap:.25rem;max-width:1100px;margin:0 auto;padding:.6rem 1rem;overflow-x:auto;white-space:nowrap}
+.nav img{width:40px;height:40px;border-radius:10px;object-fit:cover;margin-right:.5rem}
+.nav a{display:block;padding:.5rem .9rem;border-radius:999px;text-decoration:none;color:var(--muted);font-weight:500}
+.nav a:hover{color:var(--text);background:var(--panel2)}
+.nav a[aria-current]{color:#0f1322;background:var(--accent);font-weight:700}
+.nav a.logo{padding:0;background:none}
 
-<body bgcolor="#000000">
+main{max-width:1100px;margin:0 auto;padding:0 1rem 4rem}
 
-<div class="separator" style="clear: both; text-align: center;"><img border="0" href="" data-original-height="1046" data-original-width="2400" height="139" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhQhSTRSY9ixz6o37GDrFj7lwA_VcyHJHCqCDj2mpNzdsrngjxT0XuEyJhJazlIByfvt-9fBsszk1UNLJQO23mJCxJe_pXStuGtoa-Th2w_ElOsWjiwHel_zmWUmoNEtU8K6MlULZZYKX1VpJOjSpxn8SBEogJu4OmVumn74MfylRhWbQSEYSWJ0-_GeSwV/s320/1000223968.png" width="320" /></div><div class="separator" style="clear: both; text-align: center;"><span style="color: white;">PLAYTV EN VIVO</span></div><div style="text-align: center;"><iframe src="https://ssh101.com/securelive/index.php?id=47917playtv" name="iframe" type="iframe" width="640" height="480" allowFullScreen="1" frameBorder="0"></iframe>
-	
+/* Portada */
+.hero{padding:3.5rem 0 2.5rem}
+.hero h1{font:800 clamp(2.2rem,5.5vw,3.8rem)/1.05 var(--display);letter-spacing:-.02em;margin-bottom:1rem}
+.hero p{color:var(--muted);max-width:46ch;margin-bottom:1.5rem}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chips a{padding:.5rem 1rem;border:1px solid var(--line);border-radius:999px;text-decoration:none;font-weight:500;background:var(--panel)}
+.chips a:hover{border-color:var(--accent);background:var(--panel2)}
+
+/* Secciones por dispositivo */
+.dev{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:2rem 3rem;padding:3rem 0;border-top:1px solid var(--line)}
+.dev h2{font:800 clamp(1.6rem,3.4vw,2.2rem)/1.15 var(--display);margin-bottom:.75rem}
+.dev p{color:var(--muted);margin-bottom:1rem;max-width:52ch}
+.banner{border-radius:14px;margin-bottom:1.25rem;border:1px solid var(--line);width:100%}
+.note{font-size:.95rem;border-left:3px solid var(--accent);padding-left:.9rem}
+.media{display:flex;flex-wrap:wrap;gap:1rem;align-items:flex-start;align-content:flex-start}
+.video{width:100%;aspect-ratio:16/9;border:0;border-radius:16px;background:#000}
+.app{display:block;width:min(100%,210px);border-radius:22px;overflow:hidden;border:1px solid var(--line);background:var(--panel);transition:transform .15s,border-color .15s}
+a.app:hover{transform:translateY(-3px);border-color:var(--accent)}
+.tile{aspect-ratio:320/280;object-fit:cover}
+.logos{display:flex;gap:1rem}
+.logos img{width:96px;height:96px;object-fit:contain;border-radius:18px;background:var(--panel);padding:.5rem;border:1px solid var(--line)}
+.btn{display:inline-block;padding:.7rem 1.3rem;border-radius:12px;background:var(--accent);color:#0f1322;font-weight:700;text-decoration:none;border:0;cursor:pointer;font:700 1rem var(--body)}
+.btn:hover{filter:brightness(1.1)}
+
+/* Pasos y códigos de Downloader */
+.steps{list-style:none;counter-reset:s;display:grid;gap:.6rem}
+.steps li{counter-increment:s;display:flex;gap:.8rem;align-items:flex-start;color:var(--text)}
+.steps li::before{content:counter(s);flex:none;width:1.9rem;height:1.9rem;border-radius:50%;background:var(--accent);color:#0f1322;font-weight:700;display:grid;place-items:center;font-size:.95rem}
+.codes{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1rem;width:100%}
+.code{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:1.1rem;display:grid;gap:.4rem}
+.code .head{display:flex;align-items:center;gap:.75rem;font-weight:700}
+.code .head img{width:52px;height:52px;border-radius:12px}
+.code output{font:800 2.4rem/1 var(--display);letter-spacing:.06em;color:var(--code);margin:.3rem 0}
+.code button{justify-self:start;background:var(--panel2);color:var(--text);border:1px solid var(--line);padding:.45rem .9rem;border-radius:10px;font:500 .95rem var(--body);cursor:pointer}
+.code button:hover{border-color:var(--code)}
+
+footer{text-align:center;color:var(--muted);font-size:.9rem;padding:2rem 1rem;border-top:1px solid var(--line)}
+
+@media (max-width:820px){
+  .dev{grid-template-columns:1fr}
+  .hero{padding-top:2rem}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+/* PlayTV */
+.live-hero{padding:3rem 0 1.5rem}
+.live-hero .banner{max-width:360px;margin-bottom:1.25rem}
+.badge{display:inline-flex;align-items:center;gap:.5rem;padding:.3rem .85rem;border-radius:999px;background:var(--panel);border:1px solid var(--line);font-weight:700;font-size:.85rem;letter-spacing:.08em;margin-bottom:1rem}
+.badge::before{content:"";width:.6rem;height:.6rem;border-radius:50%;background:#ff4d5e;animation:pulse 1.6s infinite}
+@keyframes pulse{50%{opacity:.35}}
+.live-hero h1{font:800 clamp(2.2rem,5.5vw,3.8rem)/1.05 var(--display);letter-spacing:-.02em;margin-bottom:.75rem}
+.live-hero p{color:var(--muted);max-width:52ch}
+.player{display:block;width:100%;aspect-ratio:16/9;border:1px solid var(--line);border-radius:18px;background:#000;box-shadow:0 20px 50px rgba(0,0,0,.45)}
+.actions{display:flex;flex-wrap:wrap;align-items:center;gap:1rem;margin-top:1.25rem}
+.actions span{color:var(--muted);font-size:.95rem}
+@media (prefers-reduced-motion:reduce){.badge::before{animation:none}}
+</style>
+</head>
+<body>
+
+<nav class="nav" aria-label="Principal">
+  <ul>
+    <li><a class="logo" href="index.html" aria-label="Inicio"><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjh7ce0raUOLbFVLhquZfJfR3kZuebugpfejlOpXEz-ySlYDtXJdqF5b8wvUABXLveDZWfqwLeal2ki8v6w6qMqMYdRraru3lwzaewvE1I6zqi_a2kT1NgBy7bER6nzJrgZwLgbLe0_nBMkc63Sh8B-UUfKWCYArMFXmSiwkQ_2JvJWem01EspKOl-B3xIg/s200/home.jpg" alt=""></a></li>
+    <li><a href="index.html">Inicio</a></li>
+    <li><a href="playtvenvivo.html" aria-current="page">PlayTV</a></li>
+    <li><a href="listasm3u.html">Listas M3U</a></li>
+    <li><a href="tienda.html">Tienda</a></li>
+    <li><a href="dispositivoscompatibles.html">Dispositivos compatibles</a></li>
+  </ul>
+</nav>
+
+<main>
+  <header class="live-hero">
+    <div class="badge">EN VIVO</div>
+    <h1>PlayTV en vivo</h1>
+    <p>Mira la señal directamente desde esta página. Si el video no carga, ábrelo en una pestaña nueva.</p>
+  </header>
+
+  <iframe class="player" src="https://ssh101.com/securelive/index.php?id=47917playtv" title="PlayTV en vivo" allow="autoplay; fullscreen" allowfullscreen loading="lazy"></iframe>
+
+  <div class="actions">
+    <a class="btn" href="https://ssh101.com/securelive/index.php?id=47917playtv" target="_blank" rel="noopener">Abrir en pestaña nueva</a>
+    <span>Toca el icono de pantalla completa del reproductor para verlo más grande.</span>
+  </div>
+</main>
+
+<footer>PlayTV en vivo</footer>
+
 </body>
-
 </html>
