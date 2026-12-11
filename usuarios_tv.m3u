@@ -33,7 +33,7 @@ http://45.235.37.228/fxhd/index.m3u8
 http://45.235.37.228/aehd/playlist.m3u8
 
 #EXTINF:-1 tvg-id="213dtv.cl" tvg-logo="https://i.imgur.com/mHL9aK8.png" group-title="Series",TNT Series
-http://190.93.224.42/TNT-SERIES/index.m3u8
+http://138.121.15.230:8081/TNT-SERIES/index.m3u8
 
 #EXTINF:-1 tvg-id="864mvstr.co" group-title="Series",TNT Novelas
 http://190.93.224.42/TNT-NOVELAS/index.m3u8
