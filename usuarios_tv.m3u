@@ -327,7 +327,7 @@ https://streaming.onnethn.com/CNN_ESPANOL/playlist.m3u8
 http://45.235.37.227/ntn24/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Canal.Cablenoticias.sv" group-title="Noticias",Cablenoticias
-https://g10.bemtv.cn/STREAM/22860/playlist.m3u8
+http://181.78.211.244:8005/play/a09u/index.m3u8
 
 #EXTINF:-1 tvg-id="Canal.CNN.Chile.sv" group-title="Noticias",CNN Chile
 http://45.235.37.227/cnnchilehd/playlist.m3u8
@@ -417,7 +417,7 @@ https://streaming.onnethn.com/EL_SEMBRADOR/playlist.m3u8
 http://138.121.15.230:8081/ENLACE/index.m3u8
 
 #EXTINF:-1 tvg-id="ewtn.pe" group-title="Religion",EWTN
-https://streaming.onnethn.com/EWTN/playlist.m3u8
+http://200.7.99.59:8000/play/a0j3/index.m3u8
 
 #EXTINF:-1 tvg-id="117dtv.co" group-title="Religion",TV Familia
 https://59d39900ebfb8.streamlock.net/tvfamilia_480p/tvfamilia_480p/playlist.m3u8
