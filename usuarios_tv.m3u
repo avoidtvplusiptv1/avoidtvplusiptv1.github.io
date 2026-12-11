@@ -38,6 +38,9 @@ http://190.93.224.42/TNT-SERIES/index.m3u8
 #EXTINF:-1 tvg-id="864mvstr.co" group-title="Series",TNT Novelas
 http://190.93.224.42/TNT-NOVELAS/index.m3u8
 
+#EXTINF:-1 tvg-logo="https://i.imgur.com/RY2O24E.png" group-title="Series",MEMORIAS SERIES
+http://181.225.96.102:8000/play/a025/index.m3u8
+
 #EXTINF:-1 tvg-id="Canal.TNT.(Sur).sv" group-title="Cine",TNT
 http://190.93.224.42/TNT/index.m3u8
 
@@ -47,14 +50,41 @@ http://45.235.37.227/cinemaxhd/playlist.m3u8
 #EXTINF:-1 tvg-id="Canal.CineClick.sv" group-title="Cine",Cineclick
 http://181.78.15.155:9800/play/a0pf
 
+#EXTINF:-1 tvg-logo="https://i.imgur.com/8R4nMQK.png" group-title="Cine",Xtime Channel
+http://181.78.15.155:9800/play/a0pe
+
 #EXTINF:-1 tvg-id="Canal.Cine.Mexicano.sv" group-title="Cine",Cinemexicano
 http://181.78.15.155:9800/play/a00d
 
 #EXTINF:-1 tvg-id="Canal.Cinema.Platino.sv" group-title="Cine",Cinema Platino
 http://181.78.15.155:9800/play/a00e
 
+#EXTINF:-1 tvg-logo="https://i.imgur.com/86QFxB3.png" group-title="Cine",CINE PREMIUM
+https://g10.bemtv.cn/STREAM/1678/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/h1Yn79J.png" group-title="Cine",CINE HISPANO
+http://181.78.12.119:16123/play/ch51/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Em6dfRV.png" group-title="Cine",CINE FAMILIAR
+http://181.78.12.119:16123/play/ch52/index.m3u8
+
 #EXTINF:-1 tvg-id="Canal.Studio.Universal.(Panregional).sv" group-title="Cine",Studio Universal
 http://138.121.15.230:8081/STUDIO-UNIVERSAL/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/pgQr1oy.png" group-title="Cine",FMH MOVIES
+http://45.235.37.228/fmhmovie/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/KU6S9k8.png" group-title="Cine",FMH FAMILY
+http://45.235.37.228/fmhfamily/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/u55P0Xa.png" group-title="Cine",REWIND
+http://45.235.37.228/fmhrewind/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/2uNET22.png" group-title="Cine",MEMORIAS FILM
+http://181.225.96.102:8000/play/a022/index.m3u8
+
+#EXTINF:-1 tvg-id="Canal.DHE.sv" group-title="Cine",DHE
+http://45.235.37.228/dhehd/playlist.m3u8
 
 #EXTINF:-1 tvg-id="518dtv.ar" group-title="Cine",Space
 http://190.93.224.42/SPACE/index.m3u8
@@ -124,6 +154,12 @@ https://g10.bemtv.cn/STREAM/9111/playlist.m3u8
 
 #EXTINF:-1 tvg-id="1317dtv.cl" group-title="Infantil",Babytv
 http://45.235.37.228/babytv/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/QeDyaDs.png" group-title="Infantil",CANAL INFANTIL
+http://181.78.12.119:16123/play/ch06/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/6kMcjeg.png" group-title="Infantil",FMH KIDS
+http://45.235.37.228/fmhkids/index.m3u8
 
 #EXTINF:-1 tvg-id="304dtv.cl" group-title="Infantil",Cartoon Network
 http://45.235.37.226/cartoonnetworkhd/index.m3u8
@@ -269,6 +305,12 @@ http://138.121.15.230:8081/TELENOVELAS/index.m3u8
 #EXTINF:-1 tvg-id="Canal.Ve.Plus.(Latinoamérica).sv" group-title="Entretenimiento",Ve Plus
 http://181.225.189.6:4000/play/a01t
 
+#EXTINF:-1 tvg-logo="https://i.imgur.com/JIwzDu5.png" group-title="Entretenimiento",ANIMOTION
+http://181.225.96.102:8000/play/a03d/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/FAudJQL.png" group-title="Entretenimiento",MEMORIAS TOONS
+http://181.225.96.102:8000/play/a026/index.m3u8
+
 #EXTINF:-1 tvg-id="977mvstr.co" group-title="Entretenimiento",RCN Novelas
 http://45.235.37.227/rcnnovelas/playlist.m3u8
 
@@ -326,11 +368,44 @@ https://g10.bemtv.cn/STREAM/9130/playlist.m3u8
 #EXTINF:-1 tvg-id="1" tvg-logo="https://www.tdtparatodos.tv/sites/default/files/la_kalle.png" group-title="Música",La Kalle
 http://181.225.190.242:8000/play/a028
 
+#EXTINF:-1 tvg-logo="https://i.imgur.com/rvjbKAd.png" group-title="Música",KIZZI
+http://181.225.96.102:8000/play/a01x/index.m3u8
+
 #EXTINF:-1 tvg-id="Canal.Zona.Latina.sv" group-title="Música",Zona Latina
 https://g10.bemtv.cn/STREAM/334/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Canal.Vía.X.sv" group-title="Música",Vía X
 https://g10.bemtv.cn/STREAM/333/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/E5x67wH.png" group-title="Música",MI MUSICA REGGAETON
+http://181.78.12.119:16123/play/ch53/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/irFWl3X.png" group-title="Música",MI MUSICA ROMANTICA
+http://181.78.12.119:16123/play/ch54/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/jMuDnB9.png" group-title="Música",MI MUSICA SALSA
+http://181.78.12.119:16123/play/ch55/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Gd2GLeR.png" group-title="Música",MI MUSICA POPULAR
+http://181.78.12.119:16123/play/ch56/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/2JIXEOM.png" group-title="Música",MI MUSICA HITS
+http://181.78.8.199:8000/play/a09u/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/HheZGYY.png" group-title="Música",MI MUSICA KPOP
+http://179.1.14.75:14007/play/a03g/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/uL2CaVe.png" group-title="Música",MEMORIAS CLASSIC
+http://181.225.96.102:8000/play/a020/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/1QkTN7e.png" group-title="Música",MEMORIAS CORAZON
+http://181.225.96.102:8000/play/a021/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Axl7XmL.png" group-title="Música",MEMORIAS TROPICAL
+http://181.225.96.102:8000/play/a024/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/oUq0gVt.png" group-title="Música",CONTACTO LATINO
+http://181.225.96.102:8000/play/a023/index.m3u8
 
 #EXTINF:-1 tvg-id="bethel.la" group-title="Religion",Bethel
 http://187.102.210.46/BETHEL/index.m3u8
