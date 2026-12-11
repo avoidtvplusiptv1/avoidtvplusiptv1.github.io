@@ -41,6 +41,9 @@ http://190.93.224.42/TNT-NOVELAS/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/RY2O24E.png" group-title="Series",MEMORIAS SERIES
 http://181.225.96.102:8000/play/a025/index.m3u8
 
+#EXTINF:-1 tvg-logo="https://imgur.com/a/akXOFWw" group-title="Series",FLASHBACK
+http://190.60.41.52:25000/play/a05p/index.m3u8
+
 #EXTINF:-1 tvg-id="Canal.TNT.(Sur).sv" group-title="Cine",TNT
 http://190.93.224.42/TNT/index.m3u8
 
