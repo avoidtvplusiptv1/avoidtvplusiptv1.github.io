@@ -306,7 +306,7 @@ http://138.121.15.230:8081/TELENOVELAS/index.m3u8
 http://181.225.189.6:4000/play/a01t
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/JIwzDu5.png" group-title="Entretenimiento",ANIMOTION
-http://181.225.96.102:8000/play/a03d/index.m3u8
+http://190.60.41.52:25000/play/a03k/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/FAudJQL.png" group-title="Entretenimiento",MEMORIAS TOONS
 http://181.225.96.102:8000/play/a026/index.m3u8
