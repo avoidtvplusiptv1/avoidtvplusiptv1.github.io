@@ -143,7 +143,6 @@ header .wrap{display:flex;align-items:center;justify-content:space-between;gap:1
   box-shadow:0 0 0 1px rgba(255,255,255,.25) inset,0 10px 40px -8px rgba(122,77,255,.8);transition:transform .15s,box-shadow .15s}
 .btn:hover{transform:translateY(-2px);box-shadow:0 0 0 1px rgba(255,255,255,.35) inset,0 16px 48px -8px rgba(255,61,154,.7)}
 .btn.sm{padding:.7rem 1.1rem;font-size:.9rem}
-.btn svg{width:1.2rem;height:1.2rem;fill:currentColor}
 
 .hero{padding:clamp(2rem,6vw,5rem) 0 clamp(3rem,8vw,6rem)}
 .hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(2rem,5vw,4rem);align-items:center}
@@ -198,7 +197,18 @@ h2.title{font:700 clamp(1.7rem,3.6vw,2.6rem)/1.15 var(--display);margin:0 0 1rem
   background:radial-gradient(70% 90% at 50% 0%,rgba(255,61,154,.28),transparent 70%),rgba(20,12,55,.6)}
 .final h2{font:900 clamp(1.9rem,4.5vw,3.2rem)/1.1 var(--display);margin:0 auto 1rem;max-width:26rem}
 .final p{color:var(--muted);margin:0 auto 2rem;max-width:30rem}
+.tg{padding-top:0}
+.tg .box{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:1.5rem 2rem;padding:clamp(1.5rem,4vw,2.5rem);border-radius:28px;border:1px solid var(--line);
+  background:radial-gradient(80% 120% at 0% 0%,rgba(56,225,255,.2),transparent 70%),rgba(20,12,55,.6)}
+.tg .icon{display:grid;place-items:center;width:4rem;height:4rem;border-radius:50%;background:var(--cyan);color:#06061a}
+.tg .icon svg{width:2rem;height:2rem;fill:currentColor;margin-right:.15rem}
+.tg h2{font:700 clamp(1.3rem,2.8vw,1.8rem)/1.2 var(--display);margin:0 0 .4rem}
+.tg p{margin:0;color:var(--muted);max-width:36rem}
+.btn svg{width:1.2rem;height:1.2rem;fill:currentColor}
 footer{padding:2rem 0 3rem;color:var(--muted);font-size:.9rem;text-align:center}
+@media (max-width:860px){
+  .tg .box{grid-template-columns:1fr;text-align:center;justify-items:center}
+}
 
 @media (max-width:860px){
   .hero .wrap{grid-template-columns:1fr}
@@ -216,7 +226,7 @@ footer{padding:2rem 0 3rem;color:var(--muted);font-size:.9rem;text-align:center}
 <header>
   <div class="wrap">
     <a class="logo" href="#inicio" aria-label="AVOID TV, inicio"><i>V</i>AVOID <b>TV</b></a>
-    <a class="btn sm wa" href="#" target="_blank" rel="noopener">Soporte</a>
+    <a class="btn sm" href="https://t.me/avoidproblemsreport7392bot" target="_blank" rel="noopener">Soporte</a>
   </div>
 </header>
 
@@ -227,10 +237,7 @@ footer{padding:2rem 0 3rem;color:var(--muted);font-size:.9rem;text-align:center}
         <h1>Bienvenido a AVOID TV<span>Tu mundo de televisión</span></h1>
         <p class="lead">Películas, series, deportes y canales en vivo reunidos en un solo lugar. Elige qué ver y empieza hoy mismo.</p>
         <div class="cta-row">
-          <a class="btn wa" href="#" target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.8 14.2c-.2.7-1.4 1.3-1.9 1.3-.5.1-1.1.1-1.8-.1-.4-.1-1-.3-1.7-.6-3-1.3-4.9-4.3-5-4.5-.2-.2-1.2-1.6-1.2-3s.8-2.1 1-2.4c.3-.3.6-.3.8-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .6l-.4.6-.5.5c-.2.2-.3.4-.1.7.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.2.5.1.7-.1l.9-1.1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.1.2.1.8-.1 1.5Z"/></svg>
-            Pide tu acceso ahora
-          </a>
+          <a class="btn go" href="#">Pide tu acceso ahora</a>
           <small>AVOID TV LISTAS M3U</small>
         </div>
       </div>
@@ -252,9 +259,9 @@ footer{padding:2rem 0 3rem;color:var(--muted);font-size:.9rem;text-align:center}
   <section>
     <div class="wrap">
       <h2 class="title">Empezar es muy simple</h2>
-      <p class="sub">Todo se hace por chat. Sin trámites largos ni formularios.</p>
+      <p class="sub">Todo se hace en línea. Sin trámites largos ni formularios.</p>
       <ol class="steps">
-        <li><h3>Escríbenos</h3><p>Toca el botón de WhatsApp y cuéntanos qué quieres ver.</p></li>
+        <li><h3>Entra</h3><p>Toca el botón de acceso y cuéntanos qué quieres ver.</p></li>
         <li><h3>Elige tu opción</h3><p>Te explicamos las opciones disponibles y escoges la que mejor te va.</p></li>
         <li><h3>Disfruta</h3><p>Recibes tu acceso y empiezas a ver tu televisión favorita.</p></li>
       </ol>
@@ -266,7 +273,22 @@ footer{padding:2rem 0 3rem;color:var(--muted);font-size:.9rem;text-align:center}
       <div class="box">
         <h2>Tu próximo canal favorito te está esperando</h2>
         <p>Entra a AVOID TV y descubre todo lo que puedes ver.</p>
-        <a class="btn wa" href="#" target="_blank" rel="noopener">Hablar por WhatsApp</a>
+        <a class="btn go" href="#">Pide tu acceso</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="tg">
+    <div class="wrap">
+      <div class="box">
+        <div class="icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M21.9 4.3 18.6 19.6c-.2 1.1-.9 1.4-1.8.9l-5-3.7-2.4 2.3c-.3.3-.5.5-1 .5l.4-5.1 9.3-8.4c.4-.4-.1-.6-.6-.2L6.1 13.1 1.2 11.6c-1.1-.3-1.1-1.1.2-1.6L20.6 2.6c.9-.3 1.7.2 1.3 1.7Z"/></svg>
+        </div>
+        <div>
+          <h2>Únete a nuestro canal de Telegram</h2>
+          <p>Entérate primero de las actualizaciones, novedades y noticias de AVOID TV.</p>
+        </div>
+        <a class="btn" href="https://t.me/avoidtviptv" target="_blank" rel="noopener">Unirme al canal</a>
       </div>
     </div>
   </section>
@@ -275,8 +297,8 @@ footer{padding:2rem 0 3rem;color:var(--muted);font-size:.9rem;text-align:center}
 <footer><div class="wrap">AVOID TV · Tu mejor opción en streaming</div></footer>
 
 <script>
-var waUrl = "listasm3u.html";
-document.querySelectorAll("a.wa").forEach(function(a){ a.href = waUrl; });
+var pageUrl = "listasm3u.html";
+document.querySelectorAll("a.go").forEach(function(a){ a.href = pageUrl; });
 
 var channels = [
   {n:"Películas", t:"Estrenos y clásicos para una noche de cine en casa.", bg:"linear-gradient(135deg,#3b1d8f,#ff3d9a)"},
