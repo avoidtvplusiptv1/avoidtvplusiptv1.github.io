@@ -410,6 +410,9 @@ http://181.225.96.102:8000/play/a024/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/oUq0gVt.png" group-title="Música",CONTACTO LATINO
 http://181.225.96.102:8000/play/a023/index.m3u8
 
+#EXTINF:-1 tvg-logo="https://i.imgur.com/NHj27CM.png" group-title="Música",Tu Musica
+https://edge.essastream.com/ltpmusictv/index.m3u8
+
 #EXTINF:-1 tvg-id="bethel.la" group-title="Religion",Bethel
 http://187.102.210.46/BETHEL/index.m3u8
 
