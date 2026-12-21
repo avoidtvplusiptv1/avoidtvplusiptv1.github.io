@@ -425,9 +425,6 @@ http://181.225.190.242:8000/play/a028
 #EXTINF:-1 tvg-logo="https://i.imgur.com/rvjbKAd.png" tvg-id="538" group-title="Música",KIZZI
 http://181.225.96.102:8000/play/a01x/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/u6zz5Xd.png" tvg-id="Canal.Concert.Channel.sv" group-title="Música",Concert Channel
-https://g10.bemtv.cn/STREAM/1679/playlist.m3u8
-
 #EXTINF:-1 tvg-logo="https://i.imgur.com/cWPE7jP.png" tvg-id="Canal.Zona.Latina.sv" group-title="Música",Zona Latina
 https://g10.bemtv.cn/STREAM/334/playlist.m3u8
 
@@ -466,6 +463,9 @@ http://181.225.96.102:8000/play/a023/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/NHj27CM.png" group-title="Música",Tu Musica
 https://edge.essastream.com/ltpmusictv/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/u6zz5Xd.png" tvg-id="Canal.Concert.Channel.sv" group-title="Música",Concert Channel
+https://g10.bemtv.cn/STREAM/1679/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/5EZ9QRX.png" tvg-id="Canal.Telehit.sv" group-title="Música",Telehit
 http://45.235.37.227/telehithd/index.m3u8
