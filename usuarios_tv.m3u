@@ -1,6 +1,6 @@
 #EXTM3U url-tvg="https://epgshare01.online/epgshare01/epg_ripper_CO1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_SV1.xml.gz,https://epg.programadorx.cl/mdiaz/gratis.xml.gz"
 #EXTINF:-1 tvg-logo="https://i.imgur.com/AQTSWmw.png" tvg-id="STAR.CHANNEL.co" group-title="Series",Star Channel
-https://g10.bemtv.cn/STREAM/22606/playlist.m3u8
+http://138.121.15.230:8081/STAR-CHANNEL/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/nkQUTgq.png" tvg-id="Warner.Channel.co" group-title="Series",Warner Channel
 http://45.235.37.228/warnerhd/playlist.m3u8
@@ -75,7 +75,7 @@ http://181.78.12.119:16123/play/ch52/index.m3u8
 http://138.121.15.230:8081/STUDIO-UNIVERSAL/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/OobzE1p.png" tvg-id="Canal.Europa.Europa.sv" group-title="Cine",Europa Europa
-https://g10.bemtv.cn/STREAM/2366/playlist.m3u8
+http://138.121.15.230:8081/EUROPA-EUROPA/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/71wm6x1.png" tvg-id="Canal.Eurochannel.sv" group-title="Cine",Eurochannel
 http://45.5.117.3:4000/play/a03y/index.m3u8
@@ -102,7 +102,7 @@ http://45.235.37.228/dhehd/playlist.m3u8
 http://190.93.224.42/SPACE/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/T9Bd6k4.png" tvg-id="AMC.co" group-title="Cine",AMC
-http://45.235.37.228/amchd/index.m3u8
+http://138.121.15.230:8081/AMC/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/HEGg4nn.png" tvg-id="GOLDEN.HD.co" group-title="Cine",Golden
 http://45.235.37.227/goldenhd/index.m3u8
@@ -135,6 +135,9 @@ http://45.235.37.228/cinecanalhd/index.m3u8
 http://138.121.15.230:8081/TCM/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Go51UXw.png" tvg-id="1506dtv.cl" group-title="Cine",Sony Movies
+http://138.121.15.230:8081/SONY-MOVIES/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/dmQeEeJ.png" tvg-id="Canal.Cine.Sony.sv" group-title="Cine",Sony Cine
 https://g10.bemtv.cn/STREAM/7688/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/ZYEt5vp.png" tvg-id="Canal.Pánico.sv" group-title="Cine",Panico
