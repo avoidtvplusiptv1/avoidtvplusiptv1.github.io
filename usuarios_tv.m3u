@@ -66,10 +66,10 @@ https://g10.bemtv.cn/STREAM/16080/playlist.m3u8
 https://g10.bemtv.cn/STREAM/1678/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/h1Yn79J.png" tvg-id="508" group-title="Cine",CINE HISPANO
-http://181.78.12.119:16123/play/ch51/index.m3u8
+http://179.1.14.75:14007/play/a03c/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Em6dfRV.png" tvg-id="507" group-title="Cine",CINE FAMILIAR
-http://181.78.12.119:16123/play/ch52/index.m3u8
+http://179.1.14.75:14007/play/a03b/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/x4rIe35.png" tvg-id="Studio.Universal.co" group-title="Cine",Studio Universal
 http://138.121.15.230:8081/STUDIO-UNIVERSAL/index.m3u8
@@ -192,7 +192,7 @@ https://g10.bemtv.cn/STREAM/9111/playlist.m3u8
 http://45.235.37.228/babytv/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/QeDyaDs.png" tvg-id="505" group-title="Infantil",CANAL INFANTIL
-http://181.78.12.119:16123/play/ch06/index.m3u8
+http://179.1.14.75:14007/play/a03d/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/6kMcjeg.png" group-title="Infantil",FMH KIDS
 http://45.235.37.228/fmhkids/index.m3u8
@@ -435,16 +435,16 @@ https://g10.bemtv.cn/STREAM/334/playlist.m3u8
 https://g10.bemtv.cn/STREAM/333/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/E5x67wH.png" group-title="Música",MI MUSICA REGGAETON
-http://181.78.12.119:16123/play/ch53/index.m3u8
+http://179.1.14.75:14007/play/a03i/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/irFWl3X.png" group-title="Música",MI MUSICA ROMANTICA
-http://181.78.12.119:16123/play/ch54/index.m3u8
+http://45.226.205.96:48000/play/a0fa/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/jMuDnB9.png" group-title="Música",MI MUSICA SALSA
-http://181.78.12.119:16123/play/ch55/index.m3u8
+http://45.226.205.96:48000/play/a0f9/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Gd2GLeR.png" group-title="Música",MI MUSICA POPULAR
-http://181.78.12.119:16123/play/ch56/index.m3u8
+http://179.1.14.75:14007/play/a03h/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/2JIXEOM.png" group-title="Música",MI MUSICA HITS
 http://179.1.14.75:14007/play/a03f/index.m3u8
