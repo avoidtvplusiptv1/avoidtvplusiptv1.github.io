@@ -423,7 +423,7 @@ http://181.78.15.155:9800/play/a01j
 https://g10.bemtv.cn/STREAM/9130/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/wYgefIW.png"  group-title="Música",La Kalle
-http://181.225.190.242:8000/play/a028
+http://200.7.99.59:8000/play/a0md/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/rvjbKAd.png" tvg-id="538" group-title="Música",KIZZI
 http://181.225.96.102:8000/play/a01x/index.m3u8
